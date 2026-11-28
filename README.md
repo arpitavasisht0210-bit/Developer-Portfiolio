@@ -1,105 +1,91 @@
+X
+# Arpita Vashisht | Developer Portfolio
 
-# 👩‍💻 Arpita Vashisht | Developer Portfolio
+### Building ideas into digital reality.
 
-### Building, Learning & Exploring Technology.
+My personal developer portfolio showcasing my background, technical skills, projects, learning journey, and achievements as a Computer Science & AI student and aspiring Software Engineer.
 
-A personal developer portfolio showcasing my technical skills, projects, certifications, and journey as a B.Tech Computer Science & Artificial Intelligence student.
+<p align="center">
+  <img src="./portfolio-preview.png" alt="Arpita Vashisht Developer Portfolio Preview" width="100%" />
+</p>
 
-🌐 **Live Portfolio:** [Visit Website](https://arpitavasisht0210-bit.github.io/Developer-Portfiolio/)
-
-💻 **GitHub Repository:** [Developer Portfolio](https://github.com/arpitavasisht0210-bit/Developer-Portfiolio)
+<p align="center">
+  <a href="https://arpitavasisht0210-bit.github.io/Developer-Portfiolio/">
+    <strong>🌐 Visit Live Portfolio</strong>
+  </a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/arpitavasisht0210-bit">
+    <strong>💻 GitHub Profile</strong>
+  </a>
+</p>
 
 ---
 
-## ✨ About the Project
+## 👩‍💻 About
 
-This portfolio website represents my journey as an aspiring Software Engineer.
+Hi, I'm **Arpita Vashisht**, a first-year B.Tech Computer Science & AI student at Vedam School of Technology.
 
-It brings together my projects, technical skills, certifications, and interests in software development and artificial intelligence.
+I'm an aspiring software developer interested in web technologies, Artificial Intelligence, and building thoughtful digital experiences.
 
-The goal was to create a clean, responsive, and visually engaging platform to showcase my work and continuous learning.
+This portfolio is a place to showcase my projects, skills, growth, and journey in technology.
 
-## 🚀 Features
+## ✨ Website Sections
 
-- Modern and professional user interface
-- Responsive design for different screen sizes
-- Personal introduction and developer profile
-- Technical skills showcase
-- Featured projects with screenshots
-- Certifications section
-- Resume access
-- Social and professional profile links
-- Smooth navigation and animations
+- **About:** An introduction to me and my interests.
+- **Skills:** Technologies and tools I'm learning and working with.
+- **Projects:** A collection of my development projects.
+- **Journey:** My learning experiences and milestones.
+- **Certificates:** Courses, certifications, and achievements.
+- **Contact:** Ways to connect and collaborate.
 
 ## 🛠️ Tech Stack
 
-| Technology | Purpose |
-|---|---|
-| HTML5 | Website structure |
-| CSS3 | Styling and responsive design |
-| JavaScript | Interactive functionality |
-| Git & GitHub | Version control |
-| GitHub Pages | Website deployment |
+- HTML5
+- CSS3
+- JavaScript
+- Git & GitHub
+- GitHub Pages
 
-## 📸 Website Preview
+## 🎨 Design Highlights
 
-Visit the live portfolio to explore the complete design and features.
+- Minimal, dark-themed interface.
+- Elegant gold accent colors.
+- Clean typography and visual hierarchy.
+- Interactive navigation.
+- Animated visual elements.
+- Personal introduction and profile section.
+- Responsive design for different screen sizes.
 
-🌐 [Open My Portfolio](https://arpitavasisht0210-bit.github.io/Developer-Portfiolio/)
+## 🚀 Run Locally
 
-## 📂 Project Structure
-
-```text
-Developer-Portfiolio/
-│
-├── index.html
-├── style.css
-├── script.js
-├── images/
-├── assets/
-└── README.md
-```
-
-*Note: Update this structure if your actual repository uses different filenames or folders.*
-
-## 💻 Run Locally
-
-1. Clone the repository:
+Clone the repository:
 
 ```bash
 git clone https://github.com/arpitavasisht0210-bit/Developer-Portfiolio.git
 ```
 
-2. Open the project folder:
+Navigate to the project folder:
 
 ```bash
 cd Developer-Portfiolio
 ```
 
-3. Open `index.html` in your browser.
+Open `index.html` in your browser.
 
-## 🎯 What I'm Working Towards
+## 🌐 Live Website
 
-- Strengthening programming fundamentals
-- Building practical software development projects
-- Exploring Artificial Intelligence and Machine Learning
-- Improving problem-solving skills
-- Learning modern development technologies
+**[Explore My Developer Portfolio](https://arpitavasisht0210-bit.github.io/Developer-Portfiolio/)**
 
-## 👩‍💻 About Me
+## 📬 Connect With Me
 
-**Arpita Vashisht**
-
-B.Tech Computer Science & Artificial Intelligence Student
-
-Aspiring Software Engineer | Web Development & AI Enthusiast
-
-## 🤝 Connect With Me
-
-- **GitHub:** [@arpitavasisht0210-bit](https://github.com/arpitavasisht0210-bit)
+- **GitHub:** [arpitavasisht0210-bit](https://github.com/arpitavasisht0210-bit)
 - **LinkedIn:** [Arpita Vashisht](https://www.linkedin.com/in/arpitavashisht/)
-- **Portfolio:** [Visit Website](https://arpitavasisht0210-bit.github.io/Developer-Portfiolio/)
+- **X:** [@ArpitaVasisht](https://x.com/ArpitaVasisht)
+- **Email:** arpitavasisht0210@gmail.com
 
 ---
 
-⭐ If you find my work interesting, feel free to explore my repositories!
+<p align="center">
+  <strong>Learning. Building. Growing.</strong><br/>
+  Every project is another step forward.
+</p>
